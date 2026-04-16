@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+}
+
+button {
+  padding: 8px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;  
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+li span {
+  flex: 1;  /* ocupa el espacio disponible */
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Botón completar */
+.complete-btn {
+  background: green;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  margin-left: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Botón eliminar */
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  margin-left: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Hover efectos */
+.complete-btn:hover {
+  background: darkgreen;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
